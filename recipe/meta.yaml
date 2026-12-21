@@ -3,7 +3,7 @@
 
 package:
   name: r-mschart
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d75f35bbf068eea0f9c1cd4aa5151555ce5b908d89b685b43603cd7b87d4889f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
